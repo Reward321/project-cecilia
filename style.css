@@ -1,0 +1,322 @@
+
+/* ================================
+   PROJECT CECILIA
+   Ivory & Burgundy Theme
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --ivory: #F7F2E8;
+    --white: #FFFDF8;
+    --burgundy: #6E2638;
+    --burgundy-dark: #492431;
+    --gold: #B58B50;
+    --text: #342B29;
+    --muted: #806C61;
+    --border: #E5DACA;
+    --soft: #EFE4D4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--ivory);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* ================================
+   NAVBAR
+================================ */
+
+.navbar {
+    width: 100%;
+    min-height: 72px;
+    background: var(--burgundy);
+    color: var(--white);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+    box-shadow: 0 3px 15px rgba(73, 36, 49, 0.12);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.menu-btn {
+    background: transparent;
+    color: var(--white);
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+    padding: 6px;
+}
+
+/* ================================
+   SEARCH AREA
+================================ */
+
+.search-area {
+    padding: 55px 20px 35px;
+    display: flex;
+    justify-content: center;
+}
+
+.search-box {
+    width: 100%;
+    max-width: 650px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    background: var(--white);
+    padding: 9px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px rgba(73, 36, 49, 0.05);
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+
+    padding: 12px;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--text);
+}
+
+.search-box input::placeholder {
+    color: #A49689;
+}
+
+.search-box button {
+    border: none;
+    background: var(--burgundy);
+    color: white;
+
+    padding: 12px 23px;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.search-box button:hover {
+    background: var(--burgundy-dark);
+}
+
+/* ================================
+   MAIN SONG AREA
+================================ */
+
+main {
+    width: 100%;
+    min-height: 65vh;
+}
+
+.song-container {
+    width: 90%;
+    max-width: 750px;
+    margin: 15px auto 60px;
+
+    background: var(--white);
+    padding: 40px;
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    box-shadow: 0 8px 30px rgba(73, 36, 49, 0.04);
+}
+
+#loading {
+    text-align: center;
+    color: var(--muted);
+    padding: 20px;
+}
+
+.song-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: var(--burgundy);
+    text-align: center;
+
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.lyrics {
+    font-size: 17px;
+    line-height: 2;
+    color: var(--text);
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* ================================
+   SIDE MENU
+================================ */
+
+.side-menu {
+    position: fixed;
+    top: 0;
+    right: -320px;
+
+    width: 280px;
+    height: 100vh;
+
+    background: var(--white);
+    padding: 30px 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    box-shadow: -5px 0 25px rgba(0,0,0,0.12);
+    z-index: 1000;
+
+    transition: right 0.3s ease;
+}
+
+.side-menu.open {
+    right: 0;
+}
+
+.side-menu a {
+    text-decoration: none;
+    color: var(--burgundy-dark);
+
+    font-size: 16px;
+    font-weight: 500;
+
+    padding: 14px 12px;
+    border-radius: 9px;
+
+    transition: background 0.2s ease;
+}
+
+.side-menu a:hover {
+    background: var(--soft);
+}
+
+.close-btn {
+    align-self: flex-end;
+    background: transparent;
+    border: none;
+
+    font-size: 23px;
+    color: var(--burgundy);
+    cursor: pointer;
+
+    margin-bottom: 25px;
+}
+
+/* ================================
+   FOOTER
+================================ */
+
+.footer {
+    background: var(--burgundy-dark);
+    color: #EBDDD1;
+
+    text-align: center;
+    padding: 35px 20px;
+
+    margin-top: 60px;
+}
+
+.footer-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--white);
+
+    margin-bottom: 5px;
+}
+
+.footer p {
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        min-height: 65px;
+        padding: 0 6%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .search-area {
+        padding: 35px 16px 25px;
+    }
+
+    .search-box {
+        padding: 7px;
+        gap: 5px;
+    }
+
+    .search-box input {
+        font-size: 14px;
+        padding: 10px 8px;
+    }
+
+    .search-box button {
+        padding: 11px 15px;
+        font-size: 13px;
+    }
+
+    .song-container {
+        width: 92%;
+        padding: 25px 20px;
+        margin-bottom: 40px;
+    }
+
+    .song-title {
+        font-size: 25px;
+    }
+
+    .lyrics {
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    .footer {
+        margin-top: 40px;
+    }
+}
