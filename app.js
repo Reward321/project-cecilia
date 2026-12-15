@@ -156,7 +156,7 @@ if (songNumber) {
 
     songContainer.innerHTML = `
         <h2>Project Cecilia</h2>
-        <p>Enter a song number to begin.</p>
+        <p>thoh  number jingrwai ban ioh ki jingrwai.</p>
     `;
 
 }
